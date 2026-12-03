@@ -2,10 +2,10 @@
   "mode": "live",
   "fixture": null,
   "first_poll_at": "2026-11-04T01:21:14Z",
-  "last_poll_at": "2026-12-02T05:26:15Z",
+  "last_poll_at": "2026-12-03T03:59:25Z",
   "ok": true,
   "auth_expired": false,
-  "duration_s": 15.17,
+  "duration_s": 1.29,
   "endpoints": {
     "vehicleOrders": "ok",
     "order": "ok",
@@ -15,29 +15,29 @@
   },
   "errors": {
     "order.note": "schema rejected ['consumerStatuses', 'garageEstimatedInvitedToSelfConfigureDate', 'garageInitialAgreementSignedAt', 'garageLeaseStatus']; retried without them",
-    "transactionStatus": "t2d: transactionStatus: HTTP 503; gateway: transactionStatus: Error in GraphQL validation; Error in GraphQL validation"
+    "transactionStatus": "t2d: transactionStatus: non-JSON response (404): Expecting value: line 1 column 1 (char 0); gateway: transactionStatus: Error in GraphQL validation; Error in GraphQL validation"
   },
-  "fields_watched": 205,
-  "changes_this_poll": 3,
-  "alertable_this_poll": 3,
+  "fields_watched": 209,
+  "changes_this_poll": 12,
+  "alertable_this_poll": 12,
   "noise_this_poll": 0,
-  "rung": 4,
+  "rung": 6,
   "next": [
     {
-      "rung": 5,
-      "name": "Build matched",
-      "field": "vehicleId / configurationStatus"
+      "rung": 7,
+      "name": "Purchase opens",
+      "field": "isPreparingPurchase / steps.titleAndReg.locked"
     },
     {
-      "rung": 6,
-      "name": "VIN assigned",
-      "field": "vin / fulfillmentSummaryStatus"
+      "rung": 8,
+      "name": "Delivery set",
+      "field": "delivery.status"
     }
   ],
   "session_created_at": "2026-11-04T01:15:22Z",
   "poll_interval_min": 240,
   "heartbeat": true,
   "full_vin": false,
-  "stage_since": "2026-11-04T01:21:14Z",
+  "stage_since": "2026-12-03T03:59:25Z",
   "next_scheduled": null
 }
