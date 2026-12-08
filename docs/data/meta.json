@@ -2,10 +2,10 @@
   "mode": "live",
   "fixture": null,
   "first_poll_at": "2026-11-04T01:21:14Z",
-  "last_poll_at": "2026-12-08T18:17:50Z",
+  "last_poll_at": "2026-12-08T20:02:11Z",
   "ok": true,
   "auth_expired": false,
-  "duration_s": 1.84,
+  "duration_s": 1.86,
   "endpoints": {
     "vehicleOrders": "ok",
     "order": "ok",
