@@ -17,11 +17,11 @@
   "isConsumerFlowComplete": false,
   "steps": [],
   "delivery": {
-    "status": "INIT",
+    "status": "APPT_SCHEDULED",
     "carrier": "RIVIAN",
-    "appointmentStart": null,
-    "appointmentEnd": null,
-    "timeZone": null
+    "appointmentStart": "2026-12-23T09:30:00",
+    "appointmentEnd": "2026-12-23T09:45:00",
+    "timeZone": "America/Denver"
   },
   "vehicle": {
     "model": "R2",
