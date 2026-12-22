@@ -2,10 +2,10 @@
   "mode": "live",
   "fixture": null,
   "first_poll_at": "2026-11-04T01:21:14Z",
-  "last_poll_at": "2026-12-22T11:00:15Z",
+  "last_poll_at": "2026-12-22T18:47:55Z",
   "ok": true,
   "auth_expired": false,
-  "duration_s": 2.27,
+  "duration_s": 2.1,
   "endpoints": {
     "vehicleOrders": "ok",
     "order": "ok",
@@ -15,11 +15,11 @@
   },
   "errors": {
     "order.note": "schema rejected ['consumerStatuses', 'garageEstimatedInvitedToSelfConfigureDate', 'garageInitialAgreementSignedAt', 'garageLeaseStatus']; retried without them",
-    "transactionStatus": "t2d: transactionStatus: non-JSON response (200): Expecting value: line 1 column 1 (char 0); gateway: transactionStatus: Error in GraphQL validation; Error in GraphQL validation"
+    "transactionStatus": "t2d: transactionStatus: non-JSON response (404): Expecting value: line 1 column 1 (char 0); gateway: transactionStatus: Error in GraphQL validation; Error in GraphQL validation"
   },
   "fields_watched": 264,
-  "changes_this_poll": 0,
-  "alertable_this_poll": 0,
+  "changes_this_poll": 3,
+  "alertable_this_poll": 3,
   "noise_this_poll": 0,
   "rung": 8,
   "next": [
