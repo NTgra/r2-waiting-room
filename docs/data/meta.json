@@ -2,10 +2,10 @@
   "mode": "live",
   "fixture": null,
   "first_poll_at": "2026-11-04T01:21:14Z",
-  "last_poll_at": "2026-12-23T18:42:35Z",
+  "last_poll_at": "2026-12-23T23:57:20Z",
   "ok": true,
   "auth_expired": false,
-  "duration_s": 2.31,
+  "duration_s": 2.45,
   "endpoints": {
     "vehicleOrders": "ok",
     "order": "ok",
@@ -18,9 +18,9 @@
     "transactionStatus": "t2d: transactionStatus: non-JSON response (404): Expecting value: line 1 column 1 (char 0); gateway: transactionStatus: Error in GraphQL validation; Error in GraphQL validation"
   },
   "fields_watched": 290,
-  "changes_this_poll": 26,
-  "alertable_this_poll": 25,
-  "noise_this_poll": 1,
+  "changes_this_poll": 0,
+  "alertable_this_poll": 0,
+  "noise_this_poll": 0,
   "rung": 9,
   "next": [
     {
