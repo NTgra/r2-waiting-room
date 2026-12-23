@@ -1,5 +1,145 @@
 [
   {
+    "path": "delivery.status",
+    "old": "APPT_SCHEDULED",
+    "new": "DELIVERY_ACCEPTED",
+    "kind": "changed",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "order.fulfillmentSummaryStatus",
+    "old": "READY_FOR_FULFILLMENT",
+    "new": "VEHICLE_DELIVERED",
+    "kind": "changed",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].roles[0]",
+    "old": null,
+    "new": "primary-owner",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.actualGeneralAssemblyDate",
+    "old": null,
+    "new": "2026-12-01",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.expectedBuildDate",
+    "old": null,
+    "new": "2026-11-21",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.expectedGeneralAssemblyStartDate",
+    "old": null,
+    "new": "2026-12-01",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.make",
+    "old": null,
+    "new": "RIVIAN",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.mobileConfiguration.exteriorColorOption.optionId",
+    "old": null,
+    "new": "EXP-BPR",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.mobileConfiguration.exteriorColorOption.optionName",
+    "old": null,
+    "new": "Borealis",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.mobileConfiguration.interiorColorOption.optionId",
+    "old": null,
+    "new": "INT-PBC",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.mobileConfiguration.interiorColorOption.optionName",
+    "old": null,
+    "new": "Black Crater Signature",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.mobileConfiguration.trimOption.optionId",
+    "old": null,
+    "new": "BLD-PRF2",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.mobileConfiguration.trimOption.optionName",
+    "old": null,
+    "new": "R2 Performance",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.model",
+    "old": null,
+    "new": "R2",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.modelYear",
+    "old": null,
+    "new": 2027,
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.otaEarlyAccessStatus",
+    "old": null,
+    "new": false,
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.plannedBuildDate",
+    "old": null,
+    "new": "2026-12-01",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vehicle.vin",
+    "old": null,
+    "new": "7PD2EAABXVN026•••",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "userInfo.vehicles[#84713a].vin",
+    "old": null,
+    "new": "7PD2EAABXVN026•••",
+    "kind": "added",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
+    "path": "vehicleOrders[0].fulfillmentSummaryStatus",
+    "old": "READY_FOR_FULFILLMENT",
+    "new": "VEHICLE_DELIVERED",
+    "kind": "changed",
+    "seen_at": "2026-12-23T18:42:35Z"
+  },
+  {
     "path": "delivery.appointmentDetails.endDateTime",
     "old": null,
     "new": "2026-12-23T09:45:00",
