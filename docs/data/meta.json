@@ -2,10 +2,10 @@
   "mode": "live",
   "fixture": null,
   "first_poll_at": "2026-11-04T01:21:14Z",
-  "last_poll_at": "2026-12-23T23:57:20Z",
+  "last_poll_at": "2026-12-24T05:34:52Z",
   "ok": true,
   "auth_expired": false,
-  "duration_s": 2.45,
+  "duration_s": 2.12,
   "endpoints": {
     "vehicleOrders": "ok",
     "order": "ok",
@@ -35,8 +35,8 @@
   "full_vin": false,
   "stage_since": "2026-12-23T18:42:35Z",
   "next_scheduled": {
-    "label": "Delivery appointment",
-    "date": "2026-12-23",
-    "field": "delivery.appointmentDetails.startDateTime"
+    "label": "Expected build",
+    "date": "2026-11-21",
+    "field": "expectedBuildDate"
   }
 }
